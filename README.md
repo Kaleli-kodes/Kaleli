@@ -1,0 +1,49 @@
+# Elijah Kaleli Muli — Personal Website
+
+This project uses semantic HTML5, responsive CSS3, and minimal vanilla JavaScript.
+
+## Run locally
+
+Node.js is not currently required for this initial static build.
+
+1. Open `index.html` in a browser.
+2. For a local web-server experience, use the Live Server extension in VS Code
+   or another static file server.
+
+## Current structure
+
+- `index.html` — complete first homepage implementation.
+- `assets/css/styles.css` — shared responsive design-system styles.
+- `assets/js/main.js` — mobile navigation, year display, and back-to-top behavior.
+- `robots.txt` — crawler instructions.
+- `sitemap.xml` — initial site index.
+
+## Implemented homepage sections
+
+- Hero and professional introduction
+- Professional profile
+- Education, writing, and technology services
+- Featured KODES development project
+- Professional contact links
+- Responsive navigation and footer
+
+## Implemented supporting pages
+
+- About
+- Education and tutoring
+- Writing and content services
+- Technology and development
+- Projects and portfolio
+- Blog and insights
+- Contact
+
+Project filtering and blog search are implemented with vanilla JavaScript.
+The contact form posts through FormSubmit to the verified email address supplied
+for this project.
+
+## Development status
+
+Stage 1 planning through Stage 6 deployment preparation are complete. The
+GitHub Pages URL is `https://kaleli-kodes.github.io/Kaleli/`. If a custom domain
+is added later, replace the canonical URL, sitemap URLs, and robots sitemap URL
+before redeploying.

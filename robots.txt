@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kaleli-kodes.github.io/Kaleli/sitemap.xml
