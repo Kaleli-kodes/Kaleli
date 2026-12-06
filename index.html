@@ -7,8 +7,11 @@
     <meta name="description" content="Portfolio of Elijah Kaleli Muli, a Mathematics and Chemistry graduate offering tutoring, academic and professional writing, and developing technology skills.">
     <meta property="og:title" content="Elijah Kaleli Muli">
     <meta property="og:description" content="Mathematics and Chemistry graduate, educator, freelance writer, and aspiring technology professional.">
+    <meta property="og:image" content="https://kaleli-kodes.github.io/Kaleli/assets/images/elijah-kaleli-muli.jpg">
     <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://kaleli-kodes.github.io/Kaleli/">
+    <link rel="preload" as="image" href="assets/images/elijah-kaleli-muli.jpg" fetchpriority="high">
     <link rel="stylesheet" href="assets/css/styles.css">
   </head>
   <body>
@@ -28,6 +31,7 @@
         </button>
 
         <div class="nav-menu" id="primary-menu">
+          <a href="index.html" aria-current="page">Home</a>
           <a href="about/index.html">About</a>
           <a href="tutoring/index.html">Tutoring</a>
           <a href="writing/index.html">Writing</a>
@@ -42,6 +46,15 @@
 
     <main id="main-content">
       <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__image">
+          <img
+            src="assets/images/elijah-kaleli-muli.jpg"
+            alt="Portrait of Elijah Kaleli Muli"
+            width="288"
+            height="288"
+            fetchpriority="high">
+        </div>
+        <div class="hero__shade" aria-hidden="true"></div>
         <div class="container hero__grid">
           <div class="hero__content">
             <p class="eyebrow">Nairobi / Kajiado, Kenya</p>
@@ -57,15 +70,13 @@
             </p>
             <div class="hero__actions" aria-label="Primary actions">
               <a class="button button--primary" href="#services">Explore my services</a>
-              <a class="button button--outline" href="#contact">Start a conversation</a>
+              <a class="button button--outline hero__button-outline" href="#contact">Start a conversation</a>
             </div>
-          </div>
-
-          <div class="portrait" aria-label="Professional portrait placeholder">
-            <div class="portrait__frame">
-              <span class="portrait__initials" aria-hidden="true">EKM</span>
-            </div>
-            <p>Professional portrait</p>
+            <ul class="hero__highlights" aria-label="Professional highlights">
+              <li>Mathematics &amp; Chemistry graduate</li>
+              <li>Writing experience since 2021</li>
+              <li>Based in Kenya</li>
+            </ul>
           </div>
         </div>
       </section>
@@ -108,35 +119,44 @@
 
           <div class="card-grid">
             <article class="service-card">
-              <div class="service-card__icon" aria-hidden="true">01</div>
-              <h3>Education &amp; tutoring</h3>
-              <p>
-                Mathematics and Chemistry tutoring, STEM academic support,
-                lesson preparation, learner assessment, and clear explanations.
-              </p>
-              <a class="text-link" href="#contact">Discuss tutoring <span aria-hidden="true">→</span></a>
+              <img class="service-card__image" src="assets/images/tutoring-study.jpg" alt="A welcoming study space for learning and tutoring" width="1200" height="800" loading="lazy">
+              <div class="service-card__body">
+                <p class="project-label">Learning support</p>
+                <h3>Education &amp; tutoring</h3>
+                <p>
+                  Mathematics and Chemistry tutoring, STEM academic support,
+                  lesson preparation, learner assessment, and clear explanations.
+                </p>
+                <a class="text-link" href="#contact">Discuss tutoring <span aria-hidden="true">→</span></a>
+              </div>
             </article>
 
             <article class="service-card">
-              <div class="service-card__icon" aria-hidden="true">02</div>
-              <h3>Writing &amp; content</h3>
-              <p>
-                Academic support, SEO articles, website content, copywriting,
-                editing, proofreading, reports, and professional documentation.
-              </p>
-              <a class="text-link" href="https://apawriters.notion.site/" target="_blank" rel="noopener noreferrer">
-                View writing portfolio <span aria-hidden="true">↗</span>
-              </a>
+              <img class="service-card__image" src="assets/images/writing-workspace.jpg" alt="A writer working at a laptop on professional content" width="1200" height="800" loading="lazy">
+              <div class="service-card__body">
+                <p class="project-label">Research &amp; communication</p>
+                <h3>Writing &amp; content</h3>
+                <p>
+                  Academic support, SEO articles, website content, copywriting,
+                  editing, proofreading, reports, and professional documentation.
+                </p>
+                <a class="text-link" href="https://apawriters.notion.site/" target="_blank" rel="noopener noreferrer">
+                  View writing portfolio <span aria-hidden="true">↗</span>
+                </a>
+              </div>
             </article>
 
             <article class="service-card">
-              <div class="service-card__icon" aria-hidden="true">03</div>
-              <h3>Technology &amp; growth</h3>
-              <p>
-                Developing practical abilities in Python, web technologies,
-                data, AI model evaluation, quality assurance, and digital productivity.
-              </p>
-              <a class="text-link" href="#projects">Explore projects <span aria-hidden="true">→</span></a>
+              <img class="service-card__image" src="assets/images/technology-circuit.jpg" alt="Close-up of electronic circuits representing technology development" width="1200" height="800" loading="lazy">
+              <div class="service-card__body">
+                <p class="project-label">Practical development</p>
+                <h3>Technology &amp; growth</h3>
+                <p>
+                  Developing practical abilities in Python, web technologies,
+                  data, AI model evaluation, quality assurance, and digital productivity.
+                </p>
+                <a class="text-link" href="#projects">Explore projects <span aria-hidden="true">→</span></a>
+              </div>
             </article>
           </div>
         </div>

@@ -15,6 +15,7 @@ Node.js is not currently required for this initial static build.
 - `index.html` — complete first homepage implementation.
 - `assets/css/styles.css` — shared responsive design-system styles.
 - `assets/js/main.js` — mobile navigation, year display, and back-to-top behavior.
+- `assets/images/` — supplied profile photo and service-related images.
 - `robots.txt` — crawler instructions.
 - `sitemap.xml` — initial site index.
 
@@ -26,6 +27,8 @@ Node.js is not currently required for this initial static build.
 - Featured KODES development project
 - Professional contact links
 - Responsive navigation and footer
+- Image-led hero featuring Elijah's supplied portrait
+- Image cards for tutoring, writing, and technology
 
 ## Implemented supporting pages
 
