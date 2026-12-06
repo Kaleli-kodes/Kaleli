@@ -16,7 +16,7 @@ Node.js is not currently required for this initial static build.
 - `assets/css/styles.css` — shared responsive design-system styles.
 - `assets/js/main.js` — mobile navigation, year display, and back-to-top behavior.
 - `assets/images/` — supplied profile photo and service-related images.
-- `apa-writers/` — separate APA Writers microsite with its own styling and interactions.
+- `apa-writers/` — separate Apa Writers microsite with its own styling and interactions.
 - `robots.txt` — crawler instructions.
 - `sitemap.xml` — initial site index.
 
@@ -44,10 +44,13 @@ Node.js is not currently required for this initial static build.
 Project filtering and blog search are implemented with vanilla JavaScript.
 The contact form posts through FormSubmit to the verified email address supplied
 for this project.
+The personal site also includes a persistent light/dark theme switch, a WhatsApp
+contact shortcut, a service feedback form, responsive navigation, and structured
+profile metadata.
 
-## APA Writers microsite
+## Apa Writers microsite
 
-The standalone APA Writers landing page is published at
+The standalone Apa Writers landing page is published at
 `https://kaleli-kodes.github.io/Kaleli/apa-writers/`. It includes searchable
 service categories, links to the public Notion sample collections, a
 mobile-friendly navigation menu, a Nairobi/Kajiado area map, and an inquiry form

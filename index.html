@@ -5,14 +5,47 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Elijah Kaleli Muli | Educator, Writer &amp; Technology Professional</title>
     <meta name="description" content="Portfolio of Elijah Kaleli Muli, a Mathematics and Chemistry graduate offering tutoring, academic and professional writing, and developing technology skills.">
+    <meta name="author" content="Elijah Kaleli Muli">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#102a43">
     <meta property="og:title" content="Elijah Kaleli Muli">
     <meta property="og:description" content="Mathematics and Chemistry graduate, educator, freelance writer, and aspiring technology professional.">
     <meta property="og:image" content="https://kaleli-kodes.github.io/Kaleli/assets/images/elijah-kaleli-muli.jpg">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Kaleli Kodes">
+    <meta property="og:url" content="https://kaleli-kodes.github.io/Kaleli/">
+    <meta property="og:locale" content="en_KE">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://kaleli-kodes.github.io/Kaleli/">
     <link rel="preload" as="image" href="assets/images/elijah-kaleli-muli.jpg" fetchpriority="high">
     <link rel="stylesheet" href="assets/css/styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Elijah Kaleli Muli",
+        "url": "https://kaleli-kodes.github.io/Kaleli/",
+        "image": "https://kaleli-kodes.github.io/Kaleli/assets/images/elijah-kaleli-muli.jpg",
+        "jobTitle": "Educator and Freelance Writer",
+        "alumniOf": {
+          "@type": "CollegeOrUniversity",
+          "name": "Catholic University of Eastern Africa"
+        },
+        "knowsAbout": [
+          "Mathematics",
+          "Chemistry",
+          "STEM education",
+          "Academic and professional writing",
+          "Web development",
+          "Data analysis"
+        ],
+        "sameAs": [
+          "https://linkedin.com/in/elijah-kaleli-b49930369/",
+          "https://upwork.com/freelancers/~01d1aab542610d3710",
+          "https://github.com/Kaleli-kodes"
+        ]
+      }
+    </script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -23,18 +56,27 @@
           Kaleli <span>kodes</span>
         </a>
 
-        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu">
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
-          <span class="nav-toggle__line"></span>
-          <span class="sr-only">Toggle navigation</span>
-        </button>
-
+        <div class="navbar__controls">
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false" title="Switch to dark mode">
+            <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+          </button>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+            <span class="nav-toggle__line"></span>
+          </button>
+        </div>
         <div class="nav-menu" id="primary-menu">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="index.html">Home</a>
+          <a href="tutoring/index.html">Education &amp; Tutoring</a>
+          <a href="writing/index.html">Writing</a>
+          <a href="apa-writers/index.html">Apa Writers</a>
+          <a href="technology/index.html">Technology</a>
+          <a href="projects/index.html">Projects</a>
+          <a href="blog/index.html">Blog &amp; Insights</a>
+          <a href="about/index.html">About</a>
+          <a href="contact/index.html">Contact</a>
+          <a class="button button--primary button--small nav-quote" href="contact/index.html#contact-form">Get a Quick Quote</a>
         </div>
       </nav>
     </header>
@@ -57,6 +99,7 @@
             <div class="hero__actions" aria-label="Primary actions">
               <a class="button button--primary" href="#services">Explore my services</a>
               <a class="button button--outline hero__button-outline" href="#contact">Start a conversation</a>
+              <a class="button button--outline hero__button-outline" href="https://wa.me/254792115507?text=Hello%20Elijah%2C%20I%20would%20like%20to%20discuss%20your%20services." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
             </div>
             <ul class="hero__highlights" aria-label="Professional highlights">
               <li>Mathematics &amp; Chemistry graduate</li>
@@ -136,7 +179,7 @@
                   editing, proofreading, reports, and professional documentation.
                 </p>
                 <a class="text-link" href="apa-writers/index.html">
-                  Explore APA Writers <span aria-hidden="true">→</span>
+                  Explore Apa Writers <span aria-hidden="true">→</span>
                 </a>
               </div>
             </article>
@@ -168,16 +211,16 @@
           </div>
 
           <article class="featured-project">
-            <div class="featured-project__visual" aria-hidden="true">
-              <span>WEB</span>
+            <div class="featured-project__visual">
+              <img src="assets/images/technology-circuit.jpg" alt="A circuit board representing the technology behind the portfolio" width="1200" height="800" loading="lazy">
             </div>
             <div class="featured-project__content">
               <p class="project-label">Programming / Technology</p>
-              <h3>KODES Portfolio Development</h3>
+              <h3>Kaleli Kodes portfolio &amp; Apa Writers</h3>
               <p>
-                A practical development project exploring the design and implementation
-                of a maintainable professional web presence using semantic HTML, CSS,
-                and JavaScript.
+                Explore my live professional portfolio and the separate Apa Writers
+                service site. These are practical web projects built with semantic
+                HTML, responsive CSS, and vanilla JavaScript.
               </p>
               <ul class="tag-list" aria-label="Technologies used">
                 <li>HTML</li>
@@ -185,11 +228,107 @@
                 <li>JavaScript</li>
                 <li>GitHub</li>
               </ul>
-              <a class="button button--outline" href="https://github.com/Kaleli-kodes/KODES" target="_blank" rel="noopener noreferrer">
-                View repository
-              </a>
+              <div class="project-actions">
+                <a class="button button--primary" href="https://kaleli-kodes.github.io/Kaleli/">View live portfolio</a>
+                <a class="button button--outline" href="apa-writers/index.html">Visit Apa Writers</a>
+                <a class="text-link" href="https://github.com/Kaleli-kodes/Kaleli" target="_blank" rel="noopener noreferrer">View this website’s source ↗</a>
+                <a class="text-link" href="https://github.com/Kaleli-kodes/KODES" target="_blank" rel="noopener noreferrer">Explore KODES on GitHub ↗</a>
+              </div>
             </div>
           </article>
+        </div>
+      </section>
+
+      <section class="section section--tinted" id="roadmap" aria-labelledby="roadmap-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Professional roadmap</p>
+            <h2 id="roadmap-title">A strong foundation. A growing body of work.</h2>
+          </div>
+          <div class="roadmap-grid">
+            <article class="roadmap-card">
+              <span class="roadmap-card__number">01</span>
+              <p class="project-label">Academic foundation</p>
+              <h3>Mathematics &amp; Chemistry graduate</h3>
+              <p>Scientific reasoning, analytical problem-solving, research, and clear academic communication.</p>
+            </article>
+            <article class="roadmap-card">
+              <span class="roadmap-card__number">02</span>
+              <p class="project-label">Education &amp; writing</p>
+              <h3>Practical support for learners and clients</h3>
+              <p>Tutoring experience and freelance writing since June 2021, with services shaped around each brief.</p>
+            </article>
+            <article class="roadmap-card">
+              <span class="roadmap-card__number">03</span>
+              <p class="project-label">Technology in progress</p>
+              <h3>Learning by building and sharing</h3>
+              <p>Developing programming, web, data, AI evaluation, quality assurance, and digital productivity skills.</p>
+            </article>
+            <article class="roadmap-card">
+              <span class="roadmap-card__number">04</span>
+              <p class="project-label">Leadership &amp; community</p>
+              <h3>Teamwork through Eleven Stars FC</h3>
+              <p>Club administration participation, coordination, meetings, documentation, and organizational planning.</p>
+            </article>
+          </div>
+          <div class="roadmap-cta">
+            <div>
+              <p class="eyebrow">Let’s work together</p>
+              <h3>Looking for tutoring, writing, or a thoughtful collaborator?</h3>
+            </div>
+            <a class="button button--primary" href="contact/index.html#contact-form">Get a Quick Quote</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="reviews" aria-labelledby="reviews-title">
+        <div class="container rating-layout">
+          <div>
+            <p class="eyebrow">Client feedback</p>
+            <h2 id="reviews-title">How was your experience?</h2>
+            <p>Your honest feedback helps me improve tutoring, writing, and professional support.</p>
+            <p class="rating-privacy">Ratings are sent privately to Apa Writers by email; no public score is displayed.</p>
+          </div>
+          <form class="rating-form" action="https://formsubmit.co/apawriters@gmail.com" method="POST">
+            <input type="hidden" name="_subject" value="Website service rating for Elijah Kaleli Muli">
+            <input type="hidden" name="_template" value="table">
+            <fieldset class="rating-fieldset">
+              <legend>Rate your service experience <span aria-hidden="true">*</span></legend>
+              <div class="star-rating" role="radiogroup" aria-label="Rating from one to five stars">
+                <input id="rating-1" name="rating" type="radio" value="1 star" required>
+                <label for="rating-1" aria-label="1 star">★</label>
+                <input id="rating-2" name="rating" type="radio" value="2 stars" required>
+                <label for="rating-2" aria-label="2 stars">★</label>
+                <input id="rating-3" name="rating" type="radio" value="3 stars" required>
+                <label for="rating-3" aria-label="3 stars">★</label>
+                <input id="rating-4" name="rating" type="radio" value="4 stars" required>
+                <label for="rating-4" aria-label="4 stars">★</label>
+                <input id="rating-5" name="rating" type="radio" value="5 stars" required>
+                <label for="rating-5" aria-label="5 stars">★</label>
+              </div>
+              <p id="rating-description" class="rating-description" aria-live="polite">Choose a rating from one to five stars.</p>
+            </fieldset>
+            <div class="form-field">
+              <label for="rated-service">Which service did you use?</label>
+              <select id="rated-service" name="service" required>
+                <option value="">Select a service</option>
+                <option>Mathematics or Chemistry tutoring</option>
+                <option>Academic or professional writing</option>
+                <option>Editing or proofreading</option>
+                <option>Technology collaboration</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="rating-comment">Feedback (optional)</label>
+              <textarea id="rating-comment" name="feedback" rows="3" maxlength="1500" placeholder="Share what went well or what could be better."></textarea>
+            </div>
+            <div class="form-field">
+              <label for="rating-email">Email (optional)</label>
+              <input id="rating-email" name="email" type="email" autocomplete="email" maxlength="254">
+            </div>
+            <button class="button button--primary" type="submit">Send rating</button>
+          </form>
         </div>
       </section>
 
@@ -212,8 +351,16 @@
               <span>Upwork</span>
               <span aria-hidden="true">↗</span>
             </a>
-            <a href="https://apawriters.notion.site/" target="_blank" rel="noopener noreferrer">
-              <span>Writing portfolio</span>
+            <a href="mailto:apawriters@gmail.com">
+              <span>Email Apa Writers</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="apa-writers/index.html">
+              <span>Apa Writers site</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a href="https://wa.me/254792115507?text=Hello%20Elijah%2C%20I%20would%20like%20to%20discuss%20your%20services." target="_blank" rel="noopener noreferrer">
+              <span>Chat on WhatsApp</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -228,10 +375,21 @@
           <p>Education, writing, and technology.</p>
         </div>
         <div class="footer-links">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
+          <a href="index.html">Home</a>
+          <a href="tutoring/index.html">Tutoring</a>
+          <a href="writing/index.html">Writing</a>
+          <a href="apa-writers/index.html">Apa Writers</a>
+          <a href="technology/index.html">Technology</a>
+          <a href="projects/index.html">Projects</a>
+          <a href="blog/index.html">Blog</a>
+          <a href="about/index.html">About</a>
+          <a href="contact/index.html">Contact</a>
+        </div>
+        <div class="footer-contact">
+          <a href="mailto:apawriters@gmail.com">apawriters@gmail.com</a>
+          <a href="tel:+254792115507">+254 792 115 507</a>
+          <a href="https://wa.me/254792115507?text=Hello%20Elijah%2C%20I%20would%20like%20to%20discuss%20your%20services." target="_blank" rel="noopener noreferrer">WhatsApp chat ↗</a>
+          <span>Nairobi / Kajiado, Kenya</span>
         </div>
         <p class="copyright">&copy; <span id="current-year">2026</span> kaleli kodes</p>
       </div>

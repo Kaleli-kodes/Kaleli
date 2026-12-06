@@ -15,6 +15,20 @@
   font-family: "Segoe UI", Arial, sans-serif;
 }
 
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --aw-ink: #e6edf5;
+  --aw-ink-soft: #c6d3e1;
+  --aw-teal: #45c6b8;
+  --aw-teal-dark: #6bd9ce;
+  --aw-gold: #f0c967;
+  --aw-paper: #0b1523;
+  --aw-white: #142237;
+  --aw-muted: #aab9ca;
+  --aw-line: #2b3d53;
+  --aw-shadow: 0 1.25rem 3rem rgba(0, 0, 0, 0.28);
+}
+
 *,
 *::before,
 *::after {
@@ -90,6 +104,7 @@ a {
 }
 
 .aw-header__inner {
+  position: relative;
   min-height: 4.75rem;
   display: flex;
   align-items: center;
@@ -138,9 +153,26 @@ a {
 }
 
 .aw-nav {
+  position: absolute;
+  top: calc(100% - 0.15rem);
+  right: 0;
+  z-index: 25;
+  width: min(23rem, calc(100vw - 2rem));
+  max-height: calc(100vh - 5.5rem);
+  display: none;
+  align-items: stretch;
+  flex-direction: column;
+  gap: 0.15rem;
+  overflow-y: auto;
+  padding: 0.85rem;
+  border: 1px solid var(--aw-line);
+  border-radius: 0 0 var(--aw-radius) var(--aw-radius);
+  background: var(--aw-white);
+  box-shadow: var(--aw-shadow);
+}
+
+.aw-nav.is-open {
   display: flex;
-  align-items: center;
-  gap: 0.25rem;
 }
 
 .aw-nav a:not(.aw-button) {
@@ -159,13 +191,37 @@ a {
 }
 
 .aw-menu-toggle {
-  display: none;
+  display: block;
   width: 2.75rem;
   height: 2.75rem;
   padding: 0.6rem;
   border: 0;
   background: transparent;
   cursor: pointer;
+}
+
+.aw-header__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.aw-theme-toggle {
+  width: 2.75rem;
+  height: 2.75rem;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--aw-line);
+  border-radius: 50%;
+  color: var(--aw-ink);
+  background: var(--aw-white);
+  font: inherit;
+  cursor: pointer;
+}
+
+.aw-theme-toggle__icon {
+  font-size: 1.3rem;
+  line-height: 1;
 }
 
 .aw-menu-toggle > span:not(.sr-only) {
@@ -851,6 +907,73 @@ a {
   cursor: pointer;
 }
 
+.aw-whatsapp {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 5rem;
+  z-index: 15;
+  display: inline-flex;
+  align-items: center;
+  padding: 0.8rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  color: #fff;
+  background: #128c7e;
+  box-shadow: var(--aw-shadow);
+  font-size: 0.9rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.aw-whatsapp:hover {
+  background: #0e7469;
+}
+
+:root[data-theme="dark"] .aw-header {
+  background: rgba(20, 34, 55, 0.96);
+}
+
+:root[data-theme="dark"] .aw-section--navy {
+  background: #071321;
+}
+
+:root[data-theme="dark"] .aw-service-card,
+:root[data-theme="dark"] .aw-sample-card,
+:root[data-theme="dark"] .aw-process li,
+:root[data-theme="dark"] .aw-standards-grid article,
+:root[data-theme="dark"] .aw-request-form {
+  background: var(--aw-white);
+}
+
+:root[data-theme="dark"] .aw-service-card__icon {
+  color: #d7f7f1;
+  background: #1b3842;
+}
+
+:root[data-theme="dark"] .aw-button--outline {
+  color: var(--aw-ink);
+  border-color: var(--aw-ink);
+}
+
+:root[data-theme="dark"] .aw-button--outline:hover {
+  color: #071321;
+  background: var(--aw-ink);
+}
+
+:root[data-theme="dark"] .aw-field input,
+:root[data-theme="dark"] .aw-field select,
+:root[data-theme="dark"] .aw-field textarea,
+:root[data-theme="dark"] .aw-filter,
+:root[data-theme="dark"] .aw-search {
+  color: var(--aw-ink);
+  border-color: var(--aw-line);
+  background: #0b1523;
+}
+
+:root[data-theme="dark"] .aw-disclaimer {
+  background: var(--aw-white);
+}
+
 @media (max-width: 980px) {
   .aw-nav {
     gap: 0;
@@ -983,6 +1106,13 @@ a {
 
   .aw-footer__portfolio {
     text-align: left;
+  }
+}
+
+@media (max-width: 520px) {
+  .aw-whatsapp {
+    right: 0.75rem;
+    bottom: 4.75rem;
   }
 }
 
