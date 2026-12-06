@@ -679,6 +679,22 @@ a {
   gap: clamp(2rem, 8vw, 7rem);
 }
 
+.aw-about-photo {
+  width: min(100%, 12rem);
+  margin: 0 0 1.4rem;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: var(--aw-radius);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.18);
+}
+
+.aw-about-photo img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: center 28%;
+}
+
 .aw-about-grid p {
   color: rgba(255, 255, 255, 0.8);
 }
@@ -879,16 +895,6 @@ a {
 .aw-footer__copyright {
   grid-column: 1 / -1;
   font-size: 0.82rem;
-}
-
-.aw-footer__portfolio {
-  color: #7de1d6;
-  text-align: right;
-  text-decoration: none;
-}
-
-.aw-footer__portfolio:hover {
-  text-decoration: underline;
 }
 
 .aw-back-to-top {
@@ -1103,16 +1109,65 @@ a {
   .aw-footer__copyright {
     grid-column: auto;
   }
-
-  .aw-footer__portfolio {
-    text-align: left;
-  }
 }
 
 @media (max-width: 520px) {
   .aw-whatsapp {
     right: 0.75rem;
     bottom: 4.75rem;
+  }
+}
+
+@media (min-width: 981px) {
+  .aw-header__inner {
+    gap: 1rem;
+  }
+
+  .aw-brand {
+    order: 1;
+    flex-shrink: 0;
+  }
+
+  .aw-nav {
+    position: static;
+    order: 2;
+    width: auto;
+    max-height: none;
+    display: flex;
+    flex: 1;
+    align-items: center;
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 0;
+    overflow: visible;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .aw-nav a:not(.aw-button) {
+    padding: 0.55rem 0.6rem;
+    font-size: 0.82rem;
+    white-space: nowrap;
+  }
+
+  .aw-nav .aw-button {
+    min-height: 2.5rem;
+    flex-shrink: 0;
+    margin-left: 0.35rem;
+    padding: 0.55rem 0.9rem;
+    white-space: nowrap;
+  }
+
+  .aw-header__actions {
+    order: 3;
+    flex-shrink: 0;
+  }
+
+  .aw-menu-toggle {
+    display: none;
   }
 }
 

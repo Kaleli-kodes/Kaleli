@@ -14,7 +14,7 @@ Node.js is not currently required for this initial static build.
 
 - `index.html` — complete first homepage implementation.
 - `assets/css/styles.css` — shared responsive design-system styles.
-- `assets/js/main.js` — mobile navigation, year display, and back-to-top behavior.
+- `assets/js/main.js` — responsive navigation, theme controls, and back-to-top behavior.
 - `assets/images/` — supplied profile photo and service-related images.
 - `apa-writers/` — separate Apa Writers microsite with its own styling and interactions.
 - `robots.txt` — crawler instructions.
@@ -45,8 +45,8 @@ Project filtering and blog search are implemented with vanilla JavaScript.
 The contact form posts through FormSubmit to the verified email address supplied
 for this project.
 The personal site also includes a persistent light/dark theme switch, a WhatsApp
-contact shortcut, a service feedback form, responsive navigation, and structured
-profile metadata.
+contact shortcut, a service feedback form, horizontal desktop navigation with a
+mobile menu, profile photography, and structured metadata.
 
 ## Apa Writers microsite
 
